@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kniffen/Advent-of-Code-2026.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kniffen/Advent-of-Code-2026/issues"
+  },
+  "homepage": "https://github.com/kniffen/Advent-of-Code-2026#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
